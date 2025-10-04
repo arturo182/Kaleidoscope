@@ -1,0 +1,7 @@
+{
+  "name": "Kaleidoscope",
+  "version": "0.0.0",
+  "build": {
+    "extraScript": "bin/pio_add_plugins.py"
+  }
+}
